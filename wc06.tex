@@ -1,0 +1,65 @@
+\documentclass[a4paper]{exam}
+
+\usepackage{amsmath,amssymb, amsthm}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{titling}
+\usepackage{forest}
+
+\usepackage{mdframed}
+
+\usepackage{xcolor}
+
+
+% Header and footer.
+\pagestyle{headandfoot}
+\runningheadrule
+\runningfootrule
+\runningheader{CS/MATH 113, SPRING 2026}{WC 06: Sets}{\theauthor}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+\firstpageheader{}{}{}
+
+% \printanswers %Uncomment this line
+
+\title{Weekly Challenge 06: Sets}
+\author{Blingblong} % <=== replace with your name student ID, e.g. Blingblong (xy012345)
+\date{CS/MATH 113 Discrete Mathematics\\Habib University\\Spring 2026}
+
+\qformat{{\large\bf \thequestion. \thequestiontitle}\hfill}
+\boxedpoints
+
+\begin{document}
+\maketitle
+
+
+\begin{questions}
+    \titledquestion{More Sets Than We Care to Count}
+    While unions and intersections of finitely many sets behave in familiar ways, these operations are most naturally understood in terms of quantifiers. This perspective allows us to extend them seamlessly to collections of sets indexed by an arbitrary set, finite or infinite.
+
+    Imagine a collection, $S$, of sets. And let $I$ be some index set (this is just some set whose elements we'll use to index the elements of $S$) such that for every element $\alpha \in I$ we have a set $S_\alpha\in S$ 
+     
+    Union and intersection involving collections of sets are defined as follows.
+    \begin{align*}
+    \bigcup_{\alpha \in I}S_\alpha = \{x\mid \exists \alpha \in I : x \in S_\alpha\}\\
+    \bigcap_{\alpha \in I}S_\alpha = \{x\mid\forall \alpha \in I : x \in S_\alpha\}
+    \end{align*}
+
+    Show that for any set $T$
+    \[
+      \bigcup_{\alpha \in I}(T \cap S_\alpha) = T \cap \left(\bigcup_{\alpha\in I}S_\alpha  \right)
+      \text{ and }
+      \bigcap_{\alpha\in I}(T \cup S_\alpha) = T \cup \left(\bigcap_{\alpha\in I}S_\alpha  \right).
+    \]
+    
+    \begin{solution}
+      % Enter your solution here.
+    \end{solution}
+    
+\end{questions}
+\end{document}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: t
+%%% End:
